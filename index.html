@@ -12,6 +12,7 @@
   
   
   
+  
 <script type="module">
 import init, * as bindings from './wordcraft-web-6a7aa9f19c704b19.js';
 
@@ -31,6 +32,8 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #wordcraft_canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
     #scripter_fonts:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 4px 10px; background: #e8eee9; color: #20392e; font: 13px system-ui, sans-serif; }
     #scripter_fonts button { padding: 3px 8px; border: 1px solid #799384; border-radius: 4px; background: white; color: inherit; font: inherit; cursor: pointer; }
+    #scripter_mac { margin-inline-start: auto; padding: 4px 10px; border-radius: 4px; background: #24543d; color: white; font-weight: 600; text-decoration: none; }
+    #scripter_mac:hover { background: #173a29; }
     #wordcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #555; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
@@ -44,6 +47,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     <button id="scripter_courier" type="button">Brug Courier New</button>
     <button id="scripter_courier_file" type="button">Vælg fontfil…</button>
     <span id="scripter_font_status" role="status">Courier New kan indlæses fra din computer.</span>
+    <a id="scripter_mac" href="./mac.html">Download til Mac</a>
   </aside>
 </body>
 </html>

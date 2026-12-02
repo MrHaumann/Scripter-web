@@ -6,6 +6,8 @@ Scripter · Versionshistorik
   lokalt i browseren.
 • Manuskripter med Courier New vises med Cousine, hvis browseren ikke
   har adgang til Courier New.
+• Brug Courier New nederst på siden kan indlæse skrifttypen fra din
+  computer. Du kan også vælge en fontfil. Browseren gemmer den lokalt.
 
 0.17.2 · 1. december 2026 · Sprog og sceneafstand
 

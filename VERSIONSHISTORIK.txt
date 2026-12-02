@@ -1,5 +1,12 @@
 Scripter · Versionshistorik
 
+2. december 2026 · Webudgave
+
+• Scripter til GitHub Pages åbner, formaterer og gemmer Word-manuskripter
+  lokalt i browseren.
+• Manuskripter med Courier New vises med Cousine, hvis browseren ikke
+  har adgang til Courier New.
+
 0.17.2 · 1. december 2026 · Sprog og sceneafstand
 
 • Dansk er standard for stavekontrol i hele manuskriptet. Sproget ændres

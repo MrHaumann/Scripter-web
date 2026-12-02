@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Scripter</title>
+  <link rel="icon" href="./scripter-bcf7c5e6354b71d4.ico" integrity="sha384-WXDkEDCeCO/+caw4NSXGelu17XGS9/QkuulnVkuWxdxtio5KSCVPnErZiwKRdxq7"/>
+  
+  
+  
+  
+  
+  
+  
+<script type="module">
+import init, * as bindings from './wordcraft-web-13bff5ddc817da12.js';
+
+const wasm = await init({ module_or_path: './wordcraft-web-bdcfd33a6470329c_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #e6e6e6; }
+    #wordcraft_canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    #wordcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: #555; font: 14px system-ui, sans-serif; pointer-events: none; }
+  </style>
+<link rel="modulepreload" href="./wordcraft-web-13bff5ddc817da12.js" crossorigin="anonymous" integrity="sha384-oF2VKd7ObDvb/KjpkTzVS6AJC70mVins2ImUc8PEeg1AtCjK+2GXrxGGt2UqWM5h"><link rel="modulepreload" href="./snippets/eframe-d31a8450ea12dfc1/inline0.js" crossorigin="anonymous" integrity="sha384-uPZQ72BwgZ4v7Km6+UIFbkDDlt7ShGEsAVEHVN/+wZSGFhItJZB83iKMFQXauTSs"><link rel="preload" href="./wordcraft-web-bdcfd33a6470329c_bg.wasm" crossorigin="anonymous" integrity="sha384-JbCDB85zULe9ppJ0riam0YuzgSk0tLTAAX0wP00qQyjahJrAeViPeXjOOh/RAOlR" as="fetch" type="application/wasm"></head>
+<body>
+  <canvas id="wordcraft_canvas"></canvas>
+  <div id="wordcraft_loading">Åbner Scripter&hellip;</div>
+</body>
+</html>

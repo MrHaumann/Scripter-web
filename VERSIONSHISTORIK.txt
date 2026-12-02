@@ -1,0 +1,38 @@
+Scripter · Versionshistorik
+
+0.17.2 · 1. december 2026 · Sprog og sceneafstand
+
+• Dansk er standard for stavekontrol i hele manuskriptet. Sproget ændres
+  under Fil → Indstillinger → Sprog.
+• Sceneoverskrifter får ekstra luft før scenestart, når skribenten ikke
+  allerede har indsat en tom linje.
+• Om Scripter viser appens version og oplysninger om Haumann Studios.
+
+0.17.1 · 1. december 2026 · Dansk stavekontrol
+
+• Når Scripter genkender dansk under manuskriptimport, vælger det dansk
+  for teksten, som Word havde mærket som engelsk.
+• Vælg Brug dansk i hele manuskriptet i sprogmenuen nederst for at rette
+  stavekontrolsproget i et eksisterende dokument.
+
+0.17.0 · 1. december 2026 · Manuskriptimport
+
+• Formatér importerede Word-dokumenter og indsatte uddrag som manuskript.
+  Scripter genkender blandt andet INT./EXT., scenenumre, handling, talere,
+  replikker, regibemærkninger og overgange som KLIP TIL.
+• Et genkendt titelblad får sin egen side med formateret titel, forfatter,
+  kladdebetegnelse og kontaktoplysninger, når de står i kilden.
+• Manuelle linjeskift fra Word kan blive til selvstændige manuskriptelementer.
+  Overflødige tomme afsnit fjernes, og linjetyperne styrer indryk og afstand.
+• Scener og talere vises i editorens oversigter. Du kan fortryde formateringen
+  i ét trin og gemme linjetyperne i en Word-fil.
+• Den danske brugerflade og ordbøgerne til dansk og engelsk følger med
+  i Windows-testbuildet.
+
+0.16.0 · 1. december 2026 · Redigering og kladder
+
+• Kompakte talerværktøjer til at finde og omdøbe talere.
+• Revision samler registrering af ændringer, faste scenenumre og eksport
+  af sider med registrerede tekstændringer.
+• Navngivne kladder kan sammenlignes, og manglende scener kan hentes tilbage.
+• Scenekort kan flytte en hel scene og vise et uddrag af dens tekst.

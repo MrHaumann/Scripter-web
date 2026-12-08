@@ -30,10 +30,12 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     body { display: flex; flex-direction: column; }
     #scripter_editor { position: relative; flex: 1; min-height: 0; }
     #wordcraft_canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-    #scripter_fonts:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 4px 10px; background: #e8eee9; color: #20392e; font: 13px system-ui, sans-serif; }
+    #scripter_toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 4px 10px; background: #e8eee9; color: #20392e; font: 13px system-ui, sans-serif; }
+    #scripter_fonts:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
     #scripter_fonts button { padding: 3px 8px; border: 1px solid #799384; border-radius: 4px; background: white; color: inherit; font: inherit; cursor: pointer; }
-    #scripter_mac { margin-inline-start: auto; padding: 4px 10px; border-radius: 4px; background: #24543d; color: white; font-weight: 600; text-decoration: none; }
-    #scripter_mac:hover { background: #173a29; }
+    .scripter_downloads { display: flex; flex-wrap: wrap; gap: 6px; margin-inline-start: auto; }
+    .scripter_downloads a { padding: 4px 10px; border-radius: 4px; background: #24543d; color: white; font-weight: 600; text-decoration: none; }
+    .scripter_downloads a:hover { background: #173a29; }
     #wordcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #555; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
@@ -43,11 +45,16 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     <canvas id="wordcraft_canvas"></canvas>
     <div id="wordcraft_loading">Åbner Scripter&hellip;</div>
   </main>
-  <aside id="scripter_fonts" aria-label="Manuskriptskrift" hidden>
-    <button id="scripter_courier" type="button">Brug Courier New</button>
-    <button id="scripter_courier_file" type="button">Vælg fontfil…</button>
-    <span id="scripter_font_status" role="status">Courier New kan indlæses fra din computer.</span>
-    <a id="scripter_mac" href="./mac.html">Download til Mac</a>
-  </aside>
+  <footer id="scripter_toolbar">
+    <aside id="scripter_fonts" aria-label="Manuskriptskrift" hidden>
+      <button id="scripter_courier" type="button">Brug Courier New</button>
+      <button id="scripter_courier_file" type="button">Vælg fontfil…</button>
+      <span id="scripter_font_status" role="status">Courier New kan indlæses fra din computer.</span>
+    </aside>
+    <nav class="scripter_downloads" aria-label="Download Scripter">
+      <a href="./mac.html">Download til Mac</a>
+      <a href="./windows.html">Download til Windows ARM64</a>
+    </nav>
+  </footer>
 </body>
 </html>
